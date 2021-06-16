@@ -26,3 +26,5 @@ $ cp -r configs/ /etc/MeowMeow/ # Probably you will need root(i.e. sudo)
 Now you can run the webserver:
 * In foreground: `$ ./_build/prod/rel/MeowMeow/bin/MeowMeow foreground`
 * In background(as a daemon): `$ ./_build/prod/rel/MeowMeow/bin/MeowMeow daemon`
+
+By default directory with the files to serve is `/var/www`, but it can be changed using `DocDir` directive in `meow.conf`
