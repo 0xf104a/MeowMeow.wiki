@@ -2,7 +2,7 @@ The MeowMeow webserver beta relases are automatically published on Docker Hub. C
 ## Example of `Dockerfile`
 Lets assume that you have written all neccessary configs and putted them in directory `config` and you have your files in directory `www`. In the root of your project,i.e. where you have `config` and `www` dirs you should put the `Dockerfile`:
 ```Dockerfile
-FROM andrewerr/meowmeow-beta:1.02-prebeta-r11 # Lates tag does not work due to change of versioning system
+FROM andrewerr/meowmeow-beta:1.02-prebeta-r11 # latest tag does not work due to change of versioning system
 
 WORKDIR / # Move to FS root
 RUN mkdir -p /etc/MeowMeow/ # Create directory for configs
